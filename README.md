@@ -11,7 +11,7 @@ samplerepo is a data scraping ETL pipeline project developed as a part of SOEN 9
 This project will gather data from different cryptocurrency markets and aggregate them into SQL tables...
 The data will be used for both supervised and unsupervised learning...
 
-##Languages and technologies used
+## Languages and technologies used
 - Python
 - MongoDB
 - Postgres
